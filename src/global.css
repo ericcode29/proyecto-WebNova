@@ -1,0 +1,31 @@
+/* 
+  Estilos globales. Aquí creamos las variables con los colores que se usan en la web. También se añade la fuente de google fonts para todos los textos.
+*/
+
+:root {
+  /* Textos */
+  --color-text-primary: #131D23;
+  --color-text-secondary: #545F73;
+
+  /* Fondos */
+  --color-bg: #F5FAFF;
+  --color-bg-fill: #EBF5FE;
+
+  /* Botones */
+  --color-btn-primary: #6DB3F2;
+  --color-btn-secondary: #DAE4ED;
+
+  /* Paleta base */
+  --color-white: #FFFFFF;
+  --color-blue-primary: #00446E;
+  --color-blue-secondary: #00446E;
+  --color-blue-tertiary: #00639B;
+}
+
+body {
+  font-family: 'Space Mono', monospace;
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  margin: 0;
+  padding: 0;
+}
