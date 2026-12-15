@@ -1,0 +1,47 @@
+.hero{
+    background-color: var(--color-bg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    @media (min-width: 768px){ 
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+    }
+}
+
+.info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; 
+    gap: 1rem;
+    text-align: center;
+    color: var(--color-text);
+    padding: 1rem;
+
+    h2{
+        font-weight: 400;
+    }
+}
+
+.coletilla{
+    color: var(--color-text-secondary);
+
+}
+
+.imagen{
+    min-width: 0;
+    padding: 1rem;
+    img{
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 20px;
+    }
+}
