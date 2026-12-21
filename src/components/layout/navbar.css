@@ -24,7 +24,8 @@ nav a{
     color: var(--color-text-primary);
     font-weight: bold;
     padding: 0.5rem;
-    transition: all 0.3s ease-in-out;
+    border-radius: 20px;
+    transition: background-color 0.3s ease-in-out; /* Transición para el efecto hover y cambie el color de fondo sin hacer un salto muy brusco */
 }
 
 nav ul{
@@ -34,6 +35,12 @@ nav ul{
 }
 
 nav ul a:hover{
+    background-color: var(--color-blue-tertiary);
+    color: var(--color-white) !important; /* important porque colapsa con estilos de otras partes */
+    border-radius: 20px;
+}
+
+.active{
     background-color: var(--color-blue-tertiary);
     color: var(--color-white) !important; /* important porque colapsa con estilos de otras partes */
     border-radius: 20px;
