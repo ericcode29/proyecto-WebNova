@@ -1,0 +1,47 @@
+/* 
+    Estilos para la barra de navegación
+*/
+
+nav{
+    background-color: var(--color-bg-fill);
+    margin-top:0;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+
+    /* Estilos para pantallas más grandes que no sean móviles dentro del nav*/
+    @media (min-width: 768px){ 
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+}
+
+nav a{
+    text-decoration: none;
+    color: var(--color-text-primary);
+    font-weight: bold;
+    padding: 0.5rem;
+    border-radius: 20px;
+    transition: background-color 0.3s ease-in-out; /* Transición para el efecto hover y cambie el color de fondo sin hacer un salto muy brusco */
+}
+
+nav ul{
+    display: flex;
+    justify-content:center;
+    gap: 0.5rem;
+}
+
+nav ul a:hover{
+    background-color: var(--color-blue-tertiary);
+    color: var(--color-white) !important; /* important porque colapsa con estilos de otras partes */
+    border-radius: 20px;
+}
+
+.active{
+    background-color: var(--color-blue-tertiary);
+    color: var(--color-white) !important; /* important porque colapsa con estilos de otras partes */
+    border-radius: 20px;
+}

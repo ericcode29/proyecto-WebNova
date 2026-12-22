@@ -1,0 +1,30 @@
+---
+/**
+ * Componente para la barra de navegación. Tiene el ennlace con el icono de la empresa y los enlaces a los servicios y a la información de la empresa.
+ */
+import "./navbar.css";
+---
+
+<nav>
+    <a href="/"><h1>🌐 WebNova Digital</h1></a>
+	<ul>
+		<a href="/servicios" id="servicios">Servicios</a>
+		<a href="/conocenos" id="conocenos">Conocenos</a>
+	</ul>
+</nav>
+
+<!-- Código JS -->
+<script>
+	
+    const servicios = document.querySelector('#servicios');
+	const conocenos = document.querySelector('#conocenos');
+	const currentPath = window.location.pathname;
+
+	/** Hacemos  que si nos encontramos en la ruta de servicios o conocenos, se muestren los enlaces como activos, indidicando la página en la que nos encontramos */
+	if (currentPath === '/servicios') {
+		servicios?.classList.add('active');
+	} else if (currentPath === '/conocenos') {
+		conocenos?.classList.add('active');
+	}
+	
+</script>

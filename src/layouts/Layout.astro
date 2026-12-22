@@ -1,0 +1,42 @@
+---
+/**
+ * Layout principal de la web. Contiene la estructura básica de la página, incluyendo el encabezado, el contenido principal y el pie de página.
+ * @slot - El contenido que se renderiza dentro del layout, es contenido dinámico.
+ */
+import '../global.css'
+import "./layout.css";
+import NavBar from "../components/layout/NavBar.astro";
+import Footer from "../components/layout/Footer.astro";
+---
+
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="generator" content={Astro.generator} />
+		<title>WebNova</title>
+
+		<!--Importación de la fuente desde Google Fonts -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+		<!-- Fin importación de fuente -->
+	</head>
+
+	<body>
+		<!--El body lo separamos en 3 partes: encabezado, contenido y pie de página -->
+		<header>
+			<NavBar />
+		</header>
+		<main>
+			<slot />
+		</main>
+		<footer>
+			<Footer />
+		</footer>
+	</body>
+</html>

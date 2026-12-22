@@ -1,0 +1,52 @@
+.hero{
+    background-color: var(--color-bg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* Estilos para pantallas más grandes*/
+    @media (min-width: 768px){ 
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+
+        /* Ponemos la imagen a la izquierda, al principio de la fila*/
+        .imagen{
+            grid-row: 1;
+        }
+    }
+}
+
+.info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; 
+    gap: 1rem;
+    text-align: center;
+    color: var(--color-text);
+    padding: 1rem;
+
+    h2{
+        font-weight: 400;
+    }
+}
+
+.coletilla{
+    color: var(--color-text-secondary);
+
+}
+
+.imagen{
+    min-width: 0;
+    padding: 1rem;
+    img{
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 20px;
+    }
+}

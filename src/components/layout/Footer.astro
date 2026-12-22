@@ -1,0 +1,19 @@
+---
+/**
+ * Footer de la web. Contiene enlaces a las secciones principales y el aviso de derechos de autor con el año actual.
+ */
+import './footer.css';
+
+const year = new Date().getFullYear(); //Código para obtener el año actual automáticamente
+---
+
+<section>
+    <h2>🌐 WebNova Digital</h2>
+    <ul>
+        <a href="/servicios">Servicios</a>
+        <a href="/conocenos">Conocenos</a>
+        <a href="/politica-de-privacidad">Política de Privacidad</a>
+        <a href="/faqs">FAQs</a>
+    </ul>
+    <p class="copyright">© {year} WebNova Digital. Todos los derechos reservados.</p>
+</section>

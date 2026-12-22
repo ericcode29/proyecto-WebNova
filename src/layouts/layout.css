@@ -1,0 +1,15 @@
+/*
+    Estilos para el Layout.
+*/
+
+body{
+    display: grid;
+}
+
+body main{
+    min-height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--color-bg);
+}
