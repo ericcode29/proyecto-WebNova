@@ -1,0 +1,109 @@
+.conocenos{ /* Estilos para la primera sección del conocenos*/
+    background-color: var(--color-white);
+    border-radius: 20px;
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    .etiqueta{
+        color: var(--color-blue-tertiary);
+        font-size: 13px;
+    }
+
+    h1{
+        font-size: 30px;
+    }
+
+    p{
+        font-size: 16px;
+        color: var(--color-text-secondary);
+        text-align:start;
+    }
+
+    @media (min-width:768px){
+        align-items: start;
+        width: 1200px;
+        
+        p{
+            text-align: left;
+            max-width: 896px;
+        }
+
+        .btn-explorar{
+            width: auto;
+            gap: 16px;
+        }
+    }
+}
+
+.btn-explorar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 80%;
+}
+
+.tecnologias{
+    background-color: var(--color-white);
+    border-radius: 20px;
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+
+    @media (min-width: 768px){
+        width: 1200px;
+    }
+
+    .contenedor-tecnologias{
+        display: flex;
+        flex-direction: column;
+        width: 90%;
+        box-sizing: border-box;
+        gap: 12px;
+
+        @media (min-width: 768px) {
+            display: flex;
+            flex-direction: row;
+            width: 1088px;
+            max-width: 100%;
+            box-sizing: border-box;
+            gap: 24px;
+        }
+    }
+}
+.solicitud{
+    background-color: var(--color-bg-fill);
+    padding: 20px;
+    width: 90%;
+    box-sizing: border-box;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 12px;
+
+    @media (min-width: 768px) { 
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        width: 1088px;
+        max-width: 100%;
+
+        div{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 16px;
+        }
+
+        button{
+            width: auto;
+        }
+    }
+}

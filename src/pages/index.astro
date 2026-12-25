@@ -4,8 +4,6 @@
  */
 import './index.css';
 import Layout from '../layouts/Layout.astro';
-import Boton from '../components/ui/Boton.astro';
-
 ---
 
 <Layout>
@@ -15,7 +13,7 @@ import Boton from '../components/ui/Boton.astro';
 				<h1>WebNova digital</h1>
 				<h2>Soluciones digitales para tu negocio</h2>
 			</div>
-			<Boton texto="Conoce nuestros servicios" id="btn-primario" type="submit" />
+			<a href="/servicios" class="boton">Conoce nuestros servicios</a>
 			<p class="coletilla">💻 Desarrollo a medida & arquitectura web</p>
 		</div>
 		<div class="imagen">
@@ -23,10 +21,3 @@ import Boton from '../components/ui/Boton.astro';
 		</div>
 	</section>
 </Layout>
-
-<script>
-	const btnPrimario = document.getElementById('btn-primario');
-	btnPrimario?.addEventListener('click', () => {
-		window.location.href = '/servicios';
-	});
-</script>

@@ -1,0 +1,55 @@
+---
+/**
+ * Página conocenos
+*/
+import Layout from '../layouts/Layout.astro';
+import TarjetaInfo from '../components/ui/tarjetaInfo.astro';
+import IconoFlecha from '../components/ui/iconoFlecha.astro';
+import IconoDev from '../components/ui/iconoDev.astro';
+import './conocenos.css';
+---
+
+<Layout>
+    <section class="conocenos">
+        <h2 class="etiqueta">SOBRE NOSOTROS</h2>
+        <h1>CONÓCENOS</h1>
+        <p>En WebNova Digital transformamos requerimientos complejos en arquitecturas web sólidas, confiables y de alto rendimiento.</p>
+        <p>Diseñamos ecosistemas digitales a medida: desde plataformas corporativas de alta disponibilidad y tiendas de comercio electrónico escalables, hasta software empresarial optimizado para impulsar el crecimiento continuo de tu negocio.</p>
+        <a href="/servicios" class="boton btn-explorar">Explorar servicios <IconoFlecha/>
+        </a>
+    </section>
+    <section class="tecnologias">
+        <h2>Herramientas que dominamos</h2>
+        <div class="contenedor-tecnologias">
+            <TarjetaInfo 
+                tecnologia="HTML5"
+                titulo="HTML5 Semántico"
+                texto="Accesibilidad y SEO nativo"
+            />
+            <TarjetaInfo 
+                tecnologia="CSS"
+                titulo="CSS Moderno"
+                texto="Flexbox - Grid"
+            />
+            <TarjetaInfo 
+                tecnologia="PHP"
+                titulo="PHP Moderno"
+                texto="Arquitectura MVC y APIs"
+            />
+            <TarjetaInfo 
+                tecnologia="SQL"
+                titulo="SQL Relacional"
+                texto="Consultas indexadas"
+            />
+        </div>
+        <div class="solicitud">
+            <div>
+                <span>
+                    <IconoDev/>
+                </span>
+                <p>¿Necesitas una auditoría de tu plataforma actual o un proyecto desde cero?</p>
+            </div>
+            <button class="boton">Iniciar consulta <IconoFlecha/></button>
+        </div>
+    </section>
+</Layout>

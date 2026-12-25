@@ -1,0 +1,37 @@
+.container{
+    background-color: var(--color-bg-fill);
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    @media (min-width: 768px){
+        flex: 1 1 0;
+        width: auto;
+        min-width: 0;
+    }
+
+    .circulo{
+        color: var(--color-blue-tertiary);
+        background-color: var(--color-white);
+        border-radius: 50%;
+        height: 48px;
+        width: 48px;
+        font-size: medium;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0.5rem;
+    }
+
+    .title{
+        font-weight: bold;
+    }
+
+    .text{
+        color: var(--color-text-secondary);
+    }
+}

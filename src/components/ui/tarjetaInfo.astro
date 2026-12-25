@@ -1,0 +1,12 @@
+---
+import './tarjetaInfo.css';
+
+
+const {tecnologia, titulo, texto} = Astro.props;
+---
+
+<div class="container">
+    <h3 class="circulo">{tecnologia}</h3>
+    <p class="title">{titulo}</p>
+    <p class="text">{texto}</p>
+</div>
